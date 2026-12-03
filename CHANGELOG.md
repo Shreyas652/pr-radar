@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.3.1 (unreleased)
+## 0.3.1 (2026-12-02)
 
-- Published to npm as `@shreyas652/pr-radar`, so the CLI runs with `npx @shreyas652/pr-radar` without cloning. The name `pr-radar` on npm belongs to an unrelated project.
+- Published to npm as [`@shreyas652/pr-radar`](https://www.npmjs.com/package/@shreyas652/pr-radar), so the CLI runs with `npx @shreyas652/pr-radar` without cloning. The name `pr-radar` on npm belongs to an unrelated project.
 - No code changes. The GitHub Action is unchanged.
 
 ## 0.3.0 (2026-11-26)
