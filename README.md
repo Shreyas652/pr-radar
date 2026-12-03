@@ -28,21 +28,21 @@ Busy open-source repos lose a lot of time to avoidable collisions:
 Requires Node.js 20+ and a GitHub token (`GITHUB_TOKEN`, `GH_TOKEN`, or a logged-in [`gh`](https://cli.github.com/) CLI).
 
 ```sh
-git clone https://github.com/Shreyas652/pr-radar.git && cd pr-radar
-npm install && npm run build
-
 # Does this repo take PRs from me? (one API call)
-node dist/src/cli.js policy openai/openai-agents-js
+npx @shreyas652/pr-radar policy openai/openai-agents-js
 
 # Whole-repo report
-node dist/src/cli.js scan openai/openai-agents-js
+npx @shreyas652/pr-radar scan openai/openai-agents-js
 
 # Check one open PR
-node dist/src/cli.js check openai/openai-agents-js --pr 2736
+npx @shreyas652/pr-radar check openai/openai-agents-js --pr 2736
 
 # Check your local branch before opening a PR (run inside your checkout)
-node dist/src/cli.js check --branch --base origin/main
+npx @shreyas652/pr-radar check --branch --base origin/main
 ```
+
+To install it once instead, run `npm install -g @shreyas652/pr-radar` and use the `pr-radar` command.
+To run it from source, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 When `owner/repo` is left out, it is read from the `origin` remote (change it with `--remote upstream`).
 

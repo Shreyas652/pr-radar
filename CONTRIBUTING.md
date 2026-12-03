@@ -19,6 +19,13 @@ npm test
 `npm test` compiles the TypeScript and runs the tests in `test/`. They use
 fixtures, so no GitHub token is needed.
 
+To run the CLI from your checkout:
+
+```sh
+npm run build
+node dist/src/cli.js policy owner/repo
+```
+
 ## Commit the build output
 
 The GitHub Action runs from the compiled files in `dist/`, and CI fails if they
