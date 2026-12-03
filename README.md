@@ -1,6 +1,14 @@
 # pr-radar
 
+[![CI](https://github.com/Shreyas652/pr-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/Shreyas652/pr-radar/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Shreyas652/pr-radar)](https://github.com/Shreyas652/pr-radar/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **See where work is already happening in a GitHub repo before you write another PR.**
+
+[Quick start](#quick-start) · [GitHub Action](#github-action) ·
+[Good first issues](https://github.com/Shreyas652/pr-radar/labels/good%20first%20issue) ·
+[Contributing](CONTRIBUTING.md)
 
 Busy open-source repos lose a lot of time to avoidable collisions:
 
@@ -20,7 +28,7 @@ Busy open-source repos lose a lot of time to avoidable collisions:
 Requires Node.js 20+ and a GitHub token (`GITHUB_TOKEN`, `GH_TOKEN`, or a logged-in [`gh`](https://cli.github.com/) CLI).
 
 ```sh
-git clone <this repo> && cd pr-radar
+git clone https://github.com/Shreyas652/pr-radar.git && cd pr-radar
 npm install && npm run build
 
 # Does this repo take PRs from me? (one API call)
