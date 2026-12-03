@@ -1,6 +1,6 @@
 {
-  "name": "pr-radar",
-  "version": "0.3.0",
+  "name": "@shreyas652/pr-radar",
+  "version": "0.3.1",
   "description": "Spot duplicate work, unclaimed issues, and merge-conflict hotspots in a GitHub repository before anyone writes another PR.",
   "type": "module",
   "bin": {
@@ -23,9 +23,22 @@
     "maintainers",
     "triage",
     "pull-requests",
-    "issues"
+    "issues",
+    "cli",
+    "github-actions"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shreyas652/pr-radar.git"
+  },
+  "homepage": "https://github.com/Shreyas652/pr-radar#readme",
+  "bugs": {
+    "url": "https://github.com/Shreyas652/pr-radar/issues"
+  },
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
     "@types/node": "^20.19.0",
     "typescript": "^5.9.0"
